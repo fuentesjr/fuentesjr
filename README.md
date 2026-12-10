@@ -3,39 +3,83 @@
   <img alt="Sal Fuentes, senior software engineer who builds with AI coding agents" src="imgs/banner-light.svg">
 </picture>
 
-I'm a senior software engineer who builds with AI coding agents every day. I think they're the biggest change in software engineering, and I'm all in on guiding these agents to build ambitious software.
+I have 15 years of production backend experience, mostly in Ruby on Rails. At GitHub, I co-led billing for Copilot for Individuals (a $10M ARR launch), took on cross-team MySQL infrastructure and capacity work, and served as first responder on billing incidents.
 
-My depth is 15 years of production backend work, mostly Ruby on Rails. At GitHub I helped ship the billing infrastructure behind Copilot subscriptions. That experience is what I bring to agent work: I know what a production system needs, so I can move fast in whatever language the problem calls for and still ship things that hold up.
+Today I build with AI coding agents every day. I think they're the biggest shift in software engineering, and my production background is the lever I bring to them: I can move fast across languages while keeping architecture, reliability, and security grounded in how real systems fail.
+
+Looking for my next **Senior / Staff backend engineering** role on a team that cares about systems craft and embraces AI-assisted development.
 
 ## 🔭 Right now
 
 - Building tools that give coding agents facts about a codebase instead of guesses
-- Going deep on web application security. As agents write more of the code, I want to be the engineer who can tell when it's exploitable.
+- Investing heavily in web application security ([TryHackMe](https://tryhackme.com/p/fuentesjr)). After years of building production backends, I want to get much better at breaking them, especially with agents writing more of the code.
 
 ## 🛠️ What I'm building
 
-**Agent workflows**
-
-| Project | What it does | Built in |
-|---|---|---|
-| [sbx-orb-provider](https://github.com/fuentesjr/sbx-orb-provider) | Self-hosts the Amp coding agent's cloud workspaces on my Linux box: one microVM per agent, default-deny network, and a daily canary that checks for drift ([walkthrough](https://fuentesjr.github.io/sbx-orb-provider/)) | Shell |
-| [autobots](https://github.com/fuentesjr/autobots) · [agenticons](https://github.com/fuentesjr/agenticons) | Named subagent rosters for Claude Code and Codex, each role pinned to a model tier | TypeScript, Go |
-| [grok-plugin-cc](https://github.com/fuentesjr/grok-plugin-cc) | Claude Code plugin that hands investigation, fixes, and review to Grok Build | JavaScript |
-
-**Codebase understanding**
-
-| Project | What it does | Built in |
-|---|---|---|
-| [c4lens](https://github.com/fuentesjr/c4lens) | Desktop app and CLI for navigating C4 architecture models stored in a repo | Rust, React |
-| [git-recon](https://github.com/fuentesjr/git-recon) | History-first codebase investigation for humans and agents | Shell |
-| [metz-scan](https://github.com/fuentesjr/metz-scan) | Finds Sandi Metz-style design pressure in Ruby and Rails code | Ruby |
-
-**Web AppSec**
-
-| Project | What it does | Built in |
-|---|---|---|
-| [rails-audit](https://github.com/fuentesjr/rails-audit) | Rails static analysis: pinned brakeman, rubocop, and reek, ranked by impact | Ruby |
-| [bobby-tables](https://github.com/fuentesjr/bobby-tables) | Interactive guide to SQL injection and parameterized queries ([live](https://fuentesjr.github.io/bobby-tables/)) | HTML, JS |
+<table>
+  <thead>
+    <tr>
+      <th align="left" width="200">Project</th>
+      <th align="left">What it does</th>
+      <th align="left" width="130">Built in</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td colspan="3"><strong>Agent workflows</strong></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/fuentesjr/sbx-orb-provider">sbx-orb-provider</a></td>
+      <td>Self-hosts the Amp coding agent's cloud workspaces on my Linux box: one microVM per agent, default-deny network, and a daily canary that checks for drift (<a href="https://fuentesjr.github.io/sbx-orb-provider/">walkthrough</a>)</td>
+      <td>Shell</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/fuentesjr/autobots">autobots</a> · <a href="https://github.com/fuentesjr/agenticons">agenticons</a></td>
+      <td>Named subagent rosters for Claude Code and Codex, each role pinned to a model tier</td>
+      <td>TypeScript, Go</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/fuentesjr/grok-plugin-cc">grok-plugin-cc</a></td>
+      <td>Claude Code plugin that hands investigation, fixes, and review to Grok Build</td>
+      <td>JavaScript</td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <td colspan="3"><strong>Codebase understanding</strong></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/fuentesjr/c4lens">c4lens</a></td>
+      <td>Desktop app and CLI for navigating C4 architecture models stored in a repo</td>
+      <td>Rust, React</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/fuentesjr/git-recon">git-recon</a></td>
+      <td>History-first codebase investigation for humans and agents</td>
+      <td>Shell</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/fuentesjr/metz-scan">metz-scan</a></td>
+      <td>Finds Sandi Metz-style design pressure in Ruby and Rails code</td>
+      <td>Ruby</td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <td colspan="3"><strong>Web AppSec</strong></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/fuentesjr/rails-audit">rails-audit</a></td>
+      <td>Rails static analysis: pinned brakeman, rubocop, and reek, ranked by impact</td>
+      <td>Ruby</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/fuentesjr/bobby-tables">bobby-tables</a></td>
+      <td>Interactive guide to SQL injection and parameterized queries (<a href="https://fuentesjr.github.io/bobby-tables/">live</a>)</td>
+      <td>HTML, JS</td>
+    </tr>
+  </tbody>
+</table>
 
 ## 🧠 How I work
 

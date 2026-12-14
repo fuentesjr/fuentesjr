@@ -7,7 +7,7 @@ I have 15 years of production backend experience, mostly in Ruby on Rails. At Gi
 
 Today I build with AI coding agents every day and practice web application security ([TryHackMe](https://tryhackme.com/p/fuentesjr)). My production background lets me move fast across languages while keeping architecture, reliability, and security grounded in how real systems fail. After years of building backends, I'm investing and focusing now on hardening them as agents write more of the code.
 
-Looking for my next **Senior / Staff backend engineering** role on a team that cares about building reliable systems and security ([interactive resume](https://fuentesjr.dev/)).
+Looking for my next **Senior / Staff backend engineering** role on a team that cares about building reliable and secure systems ([interactive resume](https://fuentesjr.dev/)).
 
 ## 🛠️ What I'm building
 

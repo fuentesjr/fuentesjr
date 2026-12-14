@@ -5,7 +5,7 @@
 
 I have 15 years of production backend experience, mostly in Ruby on Rails. At GitHub, I co-led billing for Copilot for Individuals, took on cross-team MySQL infrastructure and capacity work, and served as first responder on billing incidents.
 
-Today I build with AI coding agents every day and practice web application security ([TryHackMe](https://tryhackme.com/p/fuentesjr)). My production background lets me move fast across languages while keeping architecture, reliability, and security grounded in how real systems fail. After years of building backends, I'm investing and focusing now on hardening them as agents write more of the code.
+Today I build with AI coding agents every day and practice web application security ([TryHackMe](https://tryhackme.com/p/fuentesjr)). My production background lets me move fast across languages while keeping architecture, reliability, and security grounded in how real systems fail. After years of building backends, I'm focused on hardening them as agents write more of the code.
 
 Looking for my next **Senior / Staff backend engineering** role on a team that cares about building reliable and secure systems ([interactive resume](https://fuentesjr.dev/)).
 
@@ -73,7 +73,7 @@ Looking for my next **Senior / Staff backend engineering** role on a team that c
 
 ## ✍️ Writing
 
-Notes on backend platforms, agentic engineering, and web security on my [blog](https://fuentesjr.github.io/blog/):
+Selected posts from my [blog](https://fuentesjr.github.io/blog/):
 
 - [Threat modeling my self-hosted AI coding sandboxes](https://fuentesjr.github.io/blog/2026/12/05/threat-modeling-my-self-hosted-ai-coding-sandboxes/) (Dec 2026)
 - [Revisiting Cybersecurity from a Rails Perspective](https://fuentesjr.github.io/blog/2026/09/28/revisiting-cybersecurity-from-a-rails-perspective/) (Sep 2026)

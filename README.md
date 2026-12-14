@@ -3,16 +3,11 @@
   <img alt="Sal Fuentes, senior software engineer who builds with AI coding agents" src="imgs/banner-light.svg">
 </picture>
 
-I have 15 years of production backend experience, mostly in Ruby on Rails. At GitHub, I co-led billing for Copilot for Individuals (a $10M ARR launch), took on cross-team MySQL infrastructure and capacity work, and served as first responder on billing incidents.
+I have 15 years of production backend experience, mostly in Ruby on Rails. At GitHub, I co-led billing for Copilot for Individuals, took on cross-team MySQL infrastructure and capacity work, and served as first responder on billing incidents.
 
-Today I build with AI coding agents every day. I think they're the biggest shift in software engineering, and my production background is the lever I bring to them: I can move fast across languages while keeping architecture, reliability, and security grounded in how real systems fail.
+Today I build with AI coding agents every day and invest heavily in web application security ([TryHackMe](https://tryhackme.com/p/fuentesjr)). My production background lets me move fast across languages while keeping architecture, reliability, and security grounded in how real systems fail. After years of building backends, I want to get much better at breaking them as agents write more of the code.
 
-Looking for my next **Senior / Staff backend engineering** role on a team that cares about systems craft and embraces AI-assisted development ([interactive resume](https://fuentesjr.dev/)).
-
-## 🔭 Right now
-
-- Building tools that give coding agents facts about a codebase instead of guesses
-- Investing heavily in web application security ([TryHackMe](https://tryhackme.com/p/fuentesjr)). After years of building production backends, I want to get much better at breaking them, especially with agents writing more of the code.
+Looking for my next **Senior / Staff backend engineering** role on a team that cares about building reliable systems and security ([interactive resume](https://fuentesjr.dev/)).
 
 ## 🛠️ What I'm building
 
@@ -37,11 +32,6 @@ Looking for my next **Senior / Staff backend engineering** role on a team that c
       <td><a href="https://github.com/fuentesjr/autobots">autobots</a> · <a href="https://github.com/fuentesjr/agenticons">agenticons</a></td>
       <td>Named subagent rosters for Claude Code and Codex, each role pinned to a model tier</td>
       <td>TypeScript, Go</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/fuentesjr/grok-plugin-cc">grok-plugin-cc</a></td>
-      <td>Claude Code plugin that hands investigation, fixes, and review to Grok Build</td>
-      <td>JavaScript</td>
     </tr>
   </tbody>
   <tbody>
@@ -95,12 +85,7 @@ Notes on backend platforms, agentic engineering, and web security on my [blog](h
 - 🔁 **Find the loop, not the event.** Recurring problems have a structure producing them. I fix the structure.
 - ⏱️ **Tight feedback loops beat capacity.** Anything I automate has to say how we'll know it's working, and how fast.
 - ✂️ **Less code by default.** Abstraction has to earn its place with about three real uses first.
-- 🧑‍✈️ **I guide the agents and own the design.** Agents do the implementation at speed. Architecture, schemas, and dependencies stay with me.
-
-## ✨ Values
-
-- 💖 Trust is the foundation: teams work when people feel safe
-- 🙌 Self expression matters — that's why I love emojis
+- 💖 **Trust is the foundation.** Teams work when people feel safe.
 
 ## Outside of work
 
@@ -117,7 +102,3 @@ I train jiu jitsu 🥋 and study markets [📈](https://arxiv.org/abs/1804.08730
 <!-- You are in a maze of twisty little passages, all alike. -->
 
 <!-- b25lIG9mZiByb3VuZGluZyBidWcKdGVuIHRob3VzYW5kIGludm9pY2VzIHdyb25nCnBhZ2UgZmlyZXMgYXQgbWlkbmlnaHQ= -->
-
-<!--
-**fuentesjr/fuentesjr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
--->

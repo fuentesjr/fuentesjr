@@ -1,11 +1,11 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="imgs/banner-dark.svg">
-  <img alt="Sal Fuentes, senior software engineer who builds with AI coding agents" src="imgs/banner-light.svg">
+  <img alt="Sal Fuentes, senior software engineer focused on backend reliability, web application security, and AI coding agents" src="imgs/banner-light.svg">
 </picture>
 
 I have 15 years of production backend experience, mostly in Ruby on Rails. At GitHub, I co-led billing for Copilot for Individuals, took on cross-team MySQL infrastructure and capacity work, and served as first responder on billing incidents.
 
-Today I build with AI coding agents every day and invest heavily in web application security ([TryHackMe](https://tryhackme.com/p/fuentesjr)). My production background lets me move fast across languages while keeping architecture, reliability, and security grounded in how real systems fail. After years of building backends, I want to get much better at breaking them as agents write more of the code.
+Today I build with AI coding agents every day and practice web application security ([TryHackMe](https://tryhackme.com/p/fuentesjr)). My production background lets me move fast across languages while keeping architecture, reliability, and security grounded in how real systems fail. After years of building backends, I'm investing and focusing now on hardening them as agents write more of the code.
 
 Looking for my next **Senior / Staff backend engineering** role on a team that cares about building reliable systems and security ([interactive resume](https://fuentesjr.dev/)).
 
@@ -87,11 +87,11 @@ Notes on backend platforms, agentic engineering, and web security on my [blog](h
 - ✂️ **Less code by default.** Abstraction has to earn its place with about three real uses first.
 - 💖 **Trust is the foundation.** Teams work when people feel safe.
 
-## Outside of work
+## ☀️ Outside of work
 
 I train jiu jitsu 🥋 and study markets [📈](https://arxiv.org/abs/1804.08730).
 
-## Get in touch
+## 💬 Get in touch
 
 - 📫 <fuentesjr@duck.com>
 - 🌐 [fuentesjr.dev](https://fuentesjr.dev/) (resume)

@@ -7,7 +7,7 @@ I have 15 years of production backend experience, mostly in Ruby on Rails. At Gi
 
 Today I build with AI coding agents every day. I think they're the biggest shift in software engineering, and my production background is the lever I bring to them: I can move fast across languages while keeping architecture, reliability, and security grounded in how real systems fail.
 
-Looking for my next **Senior / Staff backend engineering** role on a team that cares about systems craft and embraces AI-assisted development.
+Looking for my next **Senior / Staff backend engineering** role on a team that cares about systems craft and embraces AI-assisted development ([interactive resume](https://fuentesjr.dev/)).
 
 ## 🔭 Right now
 
@@ -30,7 +30,7 @@ Looking for my next **Senior / Staff backend engineering** role on a team that c
     </tr>
     <tr>
       <td><a href="https://github.com/fuentesjr/sbx-orb-provider">sbx-orb-provider</a></td>
-      <td>Self-hosts the Amp coding agent's cloud workspaces on my Linux box: one microVM per agent, default-deny network, and a daily canary that checks for drift (<a href="https://fuentesjr.github.io/sbx-orb-provider/">walkthrough</a>)</td>
+      <td>Self-hosts the Amp coding agent's cloud workspaces on my Linux box: one microVM per agent, default-deny network, and a daily canary that checks for drift (<a href="https://fuentesjr.github.io/sbx-orb-provider/">walkthrough</a> · <a href="https://fuentesjr.github.io/blog/2026/12/05/threat-modeling-my-self-hosted-ai-coding-sandboxes/">threat model</a>)</td>
       <td>Shell</td>
     </tr>
     <tr>
@@ -81,6 +81,14 @@ Looking for my next **Senior / Staff backend engineering** role on a team that c
   </tbody>
 </table>
 
+## ✍️ Writing
+
+Notes on backend platforms, agentic engineering, and web security on my [blog](https://fuentesjr.github.io/blog/):
+
+- [Threat modeling my self-hosted AI coding sandboxes](https://fuentesjr.github.io/blog/2026/12/05/threat-modeling-my-self-hosted-ai-coding-sandboxes/) (Dec 2026)
+- [Revisiting Cybersecurity from a Rails Perspective](https://fuentesjr.github.io/blog/2026/09/28/revisiting-cybersecurity-from-a-rails-perspective/) (Sep 2026)
+- [Claude Code, Six Months In](https://fuentesjr.github.io/blog/2026/03/13/claude-code-six-months-in/) (Mar 2026)
+
 ## 🧠 How I work
 
 - 🔭 **Big picture first.** I want the architecture and the business reason before I touch code. If I can't draw it, I don't understand it yet.
@@ -101,6 +109,9 @@ I train jiu jitsu 🥋 and study markets [📈](https://arxiv.org/abs/1804.08730
 ## Get in touch
 
 - 📫 <fuentesjr@duck.com>
+- 🌐 [fuentesjr.dev](https://fuentesjr.dev/) (resume)
+- ✍️ [fuentesjr.github.io/blog](https://fuentesjr.github.io/blog/)
+- 🛡️ [tryhackme.com/p/fuentesjr](https://tryhackme.com/p/fuentesjr)
 - 🔗 [linkedin.com/in/fuentesjr](https://www.linkedin.com/in/fuentesjr)
 
 <!-- You are in a maze of twisty little passages, all alike. -->
